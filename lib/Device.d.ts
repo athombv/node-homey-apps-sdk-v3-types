@@ -140,9 +140,9 @@ declare class Device extends SimpleClass {
     /**
      * Set the device's energy object
      * @since 3.0.0
-     * @param {object} energy
+     * @param {object|null} energy
      */
-    setEnergy(energy: object): Promise<void>;
+    setEnergy(energy: object|null): Promise<void>;
     /**
      * Get a device's capability value
      * @param {string} capabilityId
